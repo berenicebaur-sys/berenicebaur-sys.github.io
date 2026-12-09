@@ -1,0 +1,14 @@
+body {
+    background-position: center;
+}
+
+.titre-principal {
+    text-align: center;
+    font-family: Georgia;
+}
+
+.presentation {
+    text-decoration: underline;
+    color: green;
+    text-align: center;
+}

@@ -1,0 +1,320 @@
+
+<!DOCTYPE HTML>
+<html lang="fr">
+
+<head>
+    <title>Bérénice Baur - Portfolio</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- CSS d'origine -->
+    <link rel="stylesheet" href="assets/css/main.css" />
+
+    <style>
+
+        /* EN-TÊTE */
+        body #header {
+            position: relative !important;
+            top: auto !important;
+            left: auto !important;
+            right: auto !important;
+            width: 100% !important;
+            height: auto !important;
+            min-height: 350px !important;
+            padding: 4em 2em !important;
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: center !important;
+            justify-content: center !important;
+            text-align: center !important;
+            background-color: #1f1815 !important;
+            background-image:
+                url("assets/css/images/overlay.png"),
+                url("images/bg.jpg") !important;
+            background-position: top left, center center !important;
+            background-repeat: repeat, no-repeat !important;
+            background-size: auto, cover !important;
+            background-attachment: scroll !important;
+        }
+
+        /* CONTENU DE L'EN-TÊTE */
+        body #header > .inner {
+            width: 100% !important;
+            max-width: 100% !important;
+            margin: 0 !important;
+            flex-grow: 0 !important;
+            text-align: center !important;
+        }
+
+        /* PHOTO DE PROFIL */
+        body #header .image.avatar {
+            display: block !important;
+            width: 6.25em !important;
+            margin: 0 auto 1.5em auto !important;
+        }
+
+        body #header .image.avatar img {
+            display: block !important;
+            width: 100% !important;
+            border-radius: 100% !important;
+        }
+
+        /* TITRE */
+        body #header h1 {
+            width: 100% !important;
+            margin: 0 !important;
+            text-align: center !important;
+            font-size: 1.5em !important;
+        }
+
+        /* VIDÉO DE PRÉSENTATION */
+        #video-presentation {
+            width: 100%;
+            padding: 3em 2em;
+            text-align: center;
+            background: #f5f5f5;
+        }
+
+        #video-presentation h2 {
+            margin-bottom: 1.5em;
+        }
+
+        .video-container {
+            width: 100%;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .video-container video {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-height: 480px;
+            border-radius: 12px;
+            background: #000;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .video-description {
+            margin-top: 1em;
+        }
+
+        /* CONTENU PRINCIPAL */
+        body #main {
+            margin-left: 0 !important;
+            width: 100% !important;
+            max-width: none !important;
+            padding: 4em 4em 2em 4em !important;
+        }
+
+        /* TABLETTES */
+        @media screen and (max-width: 980px) {
+            body #header {
+                width: 100% !important;
+                min-height: 300px !important;
+                padding: 4em 2em !important;
+            }
+
+            body #main {
+                width: 100% !important;
+                margin: 0 !important;
+                padding: 4em 3em 2em 3em !important;
+            }
+        }
+
+        /* MOBILES */
+        @media screen and (max-width: 736px) {
+            body #header {
+                min-height: 250px !important;
+                padding: 3em 1.5em !important;
+            }
+
+            body #main {
+                padding: 2.5em 1.5em 1em 1.5em !important;
+            }
+
+            #video-presentation {
+                padding: 2em 1em;
+            }
+        }
+
+    </style>
+</head>
+
+<body class="is-preload">
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="inner">
+
+            <a href="index.html" class="image avatar">
+                <img src="images/avatar.jpg" alt="Bérénice Baur" />
+            </a>
+
+            <h1>
+                <strong>Je suis Bérénice Baur</strong><br />
+                Bienvenue sur mon site !
+            </h1>
+
+        </div>
+    </header>
+
+    <!-- VIDÉO DE PRÉSENTATION -->
+    <section id="video-presentation">
+
+        <h2>Découvrez mon parcours en vidéo</h2>
+
+        <div class="video-container">
+
+            <video controls playsinline preload="metadata">
+                  poster="images/imagevideo.jpeg"
+                <source src="./videopresentation.mp4" type="video/mp4">
+                Votre navigateur ne prend pas en charge la lecture vidéo.
+            </video>
+
+        </div>
+
+        <p class="video-description">
+            Apprenez à me connaître et découvrez mes projets et
+            mes activités.
+        </p>
+
+    </section>
+
+    <!-- CONTENU PRINCIPAL -->
+    <div id="main">
+
+        <!-- PRÉSENTATION -->
+        <section id="one">
+            <header class="major">
+                <h2>
+                    Étudiante en deuxième année de BUT Techniques de Commercialisation,
+                    spécialisée en Business International.
+                </h2>
+            </header>
+
+            <p>
+                Actuellement à l'IUT de Montpellier-Sète, je développe mes compétences
+                en marketing, communication et commerce à travers mes études et
+                différents projets. Curieuse, dynamique et créative, je souhaite
+                enrichir mon expérience et construire mon projet professionnel.
+            </p>
+        </section>
+
+        <!-- COMPÉTENCES ET RÉALISATIONS -->
+        <section id="two">
+            <h2>Mes compétences &amp; réalisations</h2>
+
+            <div class="row">
+
+                <article class="col-6 col-12-xsmall">
+                    <a href="competences.html" class="image fit">
+                        <img src="images/thumbs/01.jpg" alt="Mes compétences" />
+                    </a>
+                    <h3><a href="competences.html">Mes compétences</a></h3>
+                    <p>Mon parcours, mes savoir-faire, mon CV et ma lettre de motivation.</p>
+                </article>
+
+                <article class="col-6 col-12-xsmall">
+                    <a href="portfolio.html" class="image fit">
+                        <img src="images/thumbs/01.jpg" alt="Portfolio" />
+                    </a>
+                    <h3><a href="portfolio.html">Mon Portfolio</a></h3>
+                    <p>Mes projets universitaires, créations et réalisations.</p>
+                </article>
+
+                <article class="col-6 col-12-xsmall">
+                    <a href="galerie.html" class="image fit">
+                        <img src="images/thumbs/01.jpg" alt="Galerie de projets" />
+                    </a>
+                    <h3><a href="galerie.html">Ma galerie de projets</a></h3>
+                    <p>Mes projets en photo.</p>
+                </article>
+
+                <article class="col-6 col-12-xsmall">
+                    <a href="experience.html" class="image fit">
+                        <img src="images/thumbs/01.jpg" alt="Mes expériences" />
+                    </a>
+                    <h3><a href="experience.html">Mes expériences</a></h3>
+                    <p>Mes expériences professionnelles.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="three">
+            <h2>Échangeons ensemble</h2>
+
+            <p>
+                Vous souhaitez en savoir plus sur mon parcours ou échanger avec moi ?
+                N'hésitez pas à me contacter :
+                <a href="mailto:berenicebaur@gmail.com">berenicebaur@gmail.com</a>
+            </p>
+
+            <ul class="actions">
+                <li>
+                    <a href="https://www.linkedin.com/in/b%C3%A9r%C3%A9nice-baur-0ab659409/"
+                       target="_blank" rel="noopener noreferrer" class="button">
+                        Mon LinkedIn
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- SITES DES CAMARADES -->
+        <section id="four">
+            <h2>Liens vers les sites des copains</h2>
+            <ul class="actions">
+                <!-- Ajoute ici les liens de tes camarades -->
+            </ul>
+        </section>
+
+        <!-- SITES DE RÉFÉRENCE -->
+        <section id="five">
+            <h2>Liens vers mes sites références</h2>
+
+            <ul class="actions">
+                <li>
+                    <a href="https://alpx-grenoble.netlify.app/"
+                       target="_blank" rel="noopener noreferrer" class="button">
+                        Découvrir le projet AlpX
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- LOCALISATION -->
+        <section id="six">
+            <h2>Localisation de mon IUT</h2>
+
+            <iframe
+                src="https://www.google.com/maps?q=IUT+Montpellier-Sète&amp;output=embed"
+                width="100%"
+                height="450"
+                style="border:0;"
+                allowfullscreen
+                loading="lazy">
+            </iframe>
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="inner">
+            <ul class="copyright">
+                <li>&copy; Bérénice Baur</li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

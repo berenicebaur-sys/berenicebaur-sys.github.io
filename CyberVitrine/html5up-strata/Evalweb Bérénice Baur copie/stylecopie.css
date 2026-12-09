@@ -1,0 +1,903 @@
+
+/* =========================================
+   AVATAR - IDENTITE VISUELLE
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --fond: #06131c;
+    --fond-clair: #0b202b;
+    --bleu: #78cde2;
+    --bleu-clair: #b0e9f3;
+    --texte: #edf5f7;
+    --texte-secondaire: #a9bac2;
+    --bordure: rgba(120, 205, 226, 0.2);
+}
+
+body {
+    background: var(--fond);
+    color: var(--texte);
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+::selection {
+    background: var(--bleu);
+    color: #06131c;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.navigation {
+    position: absolute;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    background: rgba(3, 15, 23, 0.65);
+    backdrop-filter: blur(12px);
+}
+
+.logo,
+.footer-logo {
+    font-family: 'Cinzel', serif;
+    font-size: 25px;
+    letter-spacing: 5px;
+    font-weight: 700;
+}
+
+.logo span,
+.footer-logo span {
+    color: var(--bleu);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.menu a {
+    color: #d6e5e9;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: var(--bleu);
+}
+
+.nav-bouton {
+    border: 1px solid var(--bordure);
+    padding: 11px 18px;
+    color: var(--bleu-clair);
+    font-size: 10px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.nav-bouton:hover {
+    background: var(--bleu);
+    color: var(--fond);
+}
+
+
+/* =========================================
+   ACCUEIL / HERO
+========================================= */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 150px 20px 100px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3, 12, 21, 0.88),
+            rgba(3, 18, 29, 0.48),
+            rgba(3, 12, 21, 0.82)
+        ),
+        url("Avatar_image.webp") center 35% / cover no-repeat;
+
+    background-attachment: scroll;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            0deg,
+            var(--fond),
+            transparent 35%,
+            rgba(0,0,0,0.2)
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+}
+
+.sous-titre {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: var(--bleu-clair);
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(65px, 12vw, 130px);
+    font-weight: 500;
+    letter-spacing: 15px;
+    line-height: 1.2;
+    text-shadow: 0 5px 35px rgba(0,0,0,0.7);
+}
+
+.ligne {
+    width: 90px;
+    height: 2px;
+    background: var(--bleu);
+    margin: 25px auto;
+}
+
+.accroche {
+    max-width: 600px;
+    margin: 0 auto 35px;
+    font-size: 15px;
+    font-weight: 300;
+    color: #d8e6eb;
+    line-height: 2;
+}
+
+.bouton {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 25px;
+    background: var(--bleu);
+    color: #071720;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border: 1px solid var(--bleu);
+    transition: 0.3s;
+}
+
+.bouton:hover {
+    background: transparent;
+    color: var(--bleu-clair);
+    transform: translateY(-3px);
+}
+
+.hero-bas {
+    position: absolute;
+    z-index: 2;
+    bottom: 35px;
+    left: 7%;
+    right: 7%;
+    display: flex;
+    justify-content: space-between;
+    color: #c4d5dc;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.hero-indication {
+    position: absolute;
+    bottom: 80px;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: var(--bleu-clair);
+}
+
+
+/* =========================================
+   SECTIONS GENERALES
+========================================= */
+
+.section {
+    padding: 110px 9%;
+}
+
+.section-entete {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.numero {
+    display: block;
+    color: var(--bleu);
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.section h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 400;
+    letter-spacing: 2px;
+    line-height: 1.3;
+}
+
+.description {
+    max-width: 650px;
+    margin: 18px auto 0;
+    color: var(--texte-secondaire);
+    font-size: 13px;
+    font-weight: 300;
+    line-height: 2;
+}
+
+.petit-titre {
+    color: var(--bleu);
+    font-size: 10px;
+    letter-spacing: 4px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   PRESENTATION
+========================================= */
+
+.presentation {
+    background: var(--fond);
+}
+
+.contenu-presentation {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.texte-presentation p {
+    font-size: 14px;
+    color: var(--texte-secondaire);
+    line-height: 2;
+    margin-bottom: 22px;
+}
+
+.image-presentation {
+    position: relative;
+}
+
+.image-presentation::before {
+    content: "";
+    position: absolute;
+    inset: 15px -15px -15px 15px;
+    border: 1px solid var(--bleu);
+    opacity: 0.5;
+    z-index: 0;
+}
+
+.image-presentation img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+}
+
+.lien-decouverte {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--bleu);
+    font-size: 10px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid var(--bleu);
+    padding-bottom: 7px;
+    transition: 0.3s;
+}
+
+.lien-decouverte:hover {
+    color: white;
+    border-color: white;
+}
+
+
+/* =========================================
+   UNIVERS PANDORA
+========================================= */
+
+.univers {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 90px 20px;
+
+    background:
+        linear-gradient(
+            rgba(3, 18, 27, 0.65),
+            rgba(3, 18, 27, 0.85)
+        ),
+        url("Avatar_image_moyenne.png") center / cover no-repeat;
+
+    border-top: 1px solid var(--bordure);
+    border-bottom: 1px solid var(--bordure);
+}
+
+.univers-contenu {
+    max-width: 720px;
+}
+
+.univers h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(35px, 6vw, 55px);
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.univers p {
+    color: #d1e0e5;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.bouton-clair {
+    background: transparent;
+    color: var(--bleu-clair);
+}
+
+
+/* =========================================
+   HISTOIRE
+========================================= */
+
+.synopsis {
+    background: var(--fond-clair);
+}
+
+.histoire-contenu {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.histoire-texte p {
+    color: var(--texte-secondaire);
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+.histoire-texte .bouton {
+    margin-top: 20px;
+}
+
+.video-bloc {
+    max-width: 1050px;
+    margin: 80px auto 0;
+}
+
+.video-titre {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    color: var(--bleu-clair);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.video {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #000;
+    border: 1px solid var(--bordure);
+    box-shadow: 0 20px 55px rgba(0,0,0,0.4);
+}
+
+.video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   TOURNAGE / GOOGLE MAPS
+========================================= */
+
+.tournage {
+    background: var(--fond);
+}
+
+.tournage-contenu {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.tournage-texte h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.tournage-texte p {
+    font-size: 13px;
+    line-height: 2;
+    color: var(--texte-secondaire);
+    margin-bottom: 20px;
+}
+
+.carte-google {
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+    background: #000;
+}
+
+.carte-google iframe {
+    display: block;
+    width: 100%;
+    height: 400px;
+    border: 0;
+}
+
+.carte-legende {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--texte-secondaire);
+}
+
+.carte-legende span {
+    color: var(--bleu);
+}
+
+
+/* =========================================
+   AFFICHE
+========================================= */
+
+.affiche {
+    background: var(--fond-clair);
+    text-align: center;
+}
+
+.affiche-image {
+    display: block;
+    position: relative;
+    width: 300px;
+    max-width: 100%;
+    margin: auto;
+    overflow: hidden;
+    border: 1px solid var(--bordure);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+.affiche-image img {
+    width: 100%;
+    transition: 0.5s;
+}
+
+.affiche-image:hover img {
+    transform: scale(1.05);
+}
+
+.affiche-hover {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 20px 10px;
+    background: rgba(3,15,23,0.9);
+    color: var(--bleu-clair);
+    font-size: 10px;
+    letter-spacing: 2px;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.affiche-image:hover .affiche-hover {
+    opacity: 1;
+}
+
+
+/* =========================================
+   CASTING
+========================================= */
+
+.acteurs {
+    background: var(--fond);
+}
+
+.galerie {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.carte {
+    display: block;
+    background: #0b202b;
+    border: 1px solid var(--bordure);
+    overflow: hidden;
+    transition: 0.35s;
+}
+
+.carte:hover {
+    transform: translateY(-9px);
+    border-color: var(--bleu);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+}
+
+.carte-image {
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+
+.carte-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.carte:hover .carte-image img {
+    transform: scale(1.07);
+}
+
+.carte-numero {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: white;
+    background: rgba(3,15,23,0.7);
+    padding: 5px 10px;
+    font-size: 10px;
+}
+
+.carte-infos {
+    padding: 22px 18px;
+}
+
+.carte-infos h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.carte-infos p {
+    color: var(--texte-secondaire);
+    font-size: 11px;
+    margin: 8px 0 20px;
+}
+
+.carte-infos span {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: var(--bleu);
+}
+
+
+/* =========================================
+   SITES ASSOCIES
+========================================= */
+
+.sites {
+    background: var(--fond-clair);
+}
+
+.liens-sites {
+    max-width: 850px;
+    margin: auto;
+}
+
+.lien-site {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px 10px;
+    border-bottom: 1px solid var(--bordure);
+    transition: 0.3s;
+}
+
+.lien-site:first-child {
+    border-top: 1px solid var(--bordure);
+}
+
+.lien-site:hover {
+    padding-left: 25px;
+    background: rgba(120,205,226,0.04);
+}
+
+.site-numero {
+    color: var(--bleu);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.site-nom {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.site-nom strong {
+    font-family: 'Cinzel', serif;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.site-nom small {
+    color: var(--texte-secondaire);
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.fleche {
+    color: var(--bleu);
+    font-size: 20px;
+}
+
+
+/* =========================================
+   FIN DE PAGE
+========================================= */
+
+.fin {
+    padding: 100px 20px;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(3, 12, 21, 0.8),
+            rgba(3, 12, 21, 0.9)
+        ),
+        url("Avatar_image_moyenne.png") center / cover no-repeat;
+}
+
+.fin > span {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--bleu);
+}
+
+.fin h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(30px, 5vw, 55px);
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin: 20px 0 35px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    padding: 55px 20px;
+    background: #030d14;
+    text-align: center;
+}
+
+.footer-logo {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.footer-phrase {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--bleu-clair);
+}
+
+.footer-ligne {
+    width: 50px;
+    height: 1px;
+    background: var(--bleu);
+    margin: 25px auto;
+}
+
+.copyright {
+    color: #899ba4;
+    font-size: 11px;
+}
+
+.signature {
+    color: #617780;
+    font-size: 10px;
+    margin-top: 10px;
+}
+
+
+/* =========================================
+   RESPONSIVE / TELEPHONE
+========================================= */
+
+@media screen and (max-width: 950px) {
+
+    .navigation {
+        padding: 18px 4%;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 9px;
+    }
+
+    .nav-bouton {
+        display: none;
+    }
+
+    .contenu-presentation {
+        gap: 40px;
+    }
+
+    .galerie {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tournage-contenu {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .navigation {
+        min-height: 70px;
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 8px;
+        letter-spacing: 0;
+    }
+
+    .hero {
+        min-height: 85vh;
+    }
+
+    .hero h1 {
+        letter-spacing: 7px;
+    }
+
+    .hero-bas {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .hero-indication {
+        display: none;
+    }
+
+    .section {
+        padding: 75px 7%;
+    }
+
+    .section-entete {
+        margin-bottom: 45px;
+    }
+
+    .contenu-presentation {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .image-presentation {
+        max-width: 350px;
+        margin: auto;
+    }
+
+    .univers {
+        min-height: 400px;
+    }
+
+    .video-bloc {
+        margin-top: 55px;
+    }
+
+    .video-titre {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .carte-google iframe {
+        height: 300px;
+    }
+
+    .galerie {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .carte-image {
+        height: 200px;
+    }
+
+    .carte-infos {
+        padding: 15px 10px;
+    }
+
+    .carte-infos h3 {
+        font-size: 13px;
+    }
+
+    .carte-infos p {
+        font-size: 10px;
+    }
+
+    .carte-infos span {
+        font-size: 8px;
+    }
+
+    .lien-site {
+        gap: 12px;
+    }
+
+    .site-nom strong {
+        font-size: 14px;
+    }
+
+}
